@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>ร้านชินโฟน ช็อป เช็กฟิล์มกระจก</title>
+  <style>
+    :root {
+      --primary: #d90429;
+      --primary-dark: #9b001c;
+      --bg: #f4f5f7;
+      --card: #ffffff;
+      --text: #1a1a1a;
+      --muted: #555555;
+      --border: #dcdcdc;
+      --star: #ffb703;
+      --blue: #0d6efd;
+    }
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); padding-bottom: 52px; }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #fff; padding: 14px 16px; position: sticky; top: 0; z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    }
+    header h1 { margin: 0; font-size: 16px; display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+    header p { margin: 4px 0 0; font-size: 12px; opacity: 0.92; }
+
+    .tabs {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      background: #fff; border-bottom: 1px solid var(--border);
+      position: sticky; top: 60px; z-index: 99;
+    }
+    .tab-btn {
+      border: none; background: none; padding: 11px 4px; font-size: 12px; font-weight: 700;
+      color: var(--muted); border-bottom: 3px solid transparent; cursor: pointer;
+    }
+    .tab-btn.active { color: var(--primary); border-bottom-color: var(--primary); background: #fff5f6; }
+
+    .container { padding: 12px; max-width: 740px; margin: 0 auto; }
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    .search-box { display: flex; gap: 8px; margin-bottom: 10px; }
+    .search-box input {
+      flex: 1; padding: 12px 14px; border: 2px solid var(--primary); border-radius: 10px;
+      font-size: 16px; outline: none; background: #fff;
+    }
+    .clear-btn {
+      background: #e9ecef; border: none; border-radius: 10px; padding: 0 14px; font-weight: 700; cursor: pointer;
+    }
+
+    .zone-title {
+      font-size: 13px; font-weight: 800; margin: 10px 0 6px; padding: 6px 10px;
+      border-radius: 8px; display: flex; align-items: center; justify-content: space-between;
+    }
+    .zone-hot { background: #ffe5e9; color: var(--primary-dark); border-left: 4px solid var(--primary); }
+    .zone-size { background: #e7f1ff; color: #084298; border-left: 4px solid var(--blue); }
+    .zone-other { background: #e9ecef; color: #333; border-left: 4px solid #6c757d; }
+
+    .all-btn-wrap { margin-bottom: 8px; }
+    .btn-all {
+      width: 100%; padding: 10px; border-radius: 10px; border: 2px solid #222;
+      background: #fff; color: #222; font-size: 14px; font-weight: 800; cursor: pointer;
+    }
+    .btn-all.active { background: #222; color: #fff; }
+
+    .size-grid { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .size-chip {
+      background: #fff; border: 1px solid #b6d4fe; color: #084298;
+      border-radius: 8px; padding: 7px 10px; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .size-chip.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+
+    .brand-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 10px; }
+    .brand-chip {
+      background: #fff; border: 1px solid var(--border); border-radius: 8px;
+      padding: 8px 4px; font-size: 12px; font-weight: 700; text-align: center; cursor: pointer;
+    }
+    .brand-chip.hot { border-color: #ffb3c1; background: #fff9fa; }
+    .brand-chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    .result-bar {
+      font-size: 12px; color: var(--muted); font-weight: 700; margin: 8px 2px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px;
+    }
+
+    .card {
+      background: var(--card); border-radius: 12px; padding: 14px; margin-bottom: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06); border: 1px solid var(--border);
+    }
+    .card-header {
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;
+      border-bottom: 1px dashed var(--border); padding-bottom: 8px; margin-bottom: 8px;
+    }
+    .model-title { font-size: 16px; font-weight: 800; color: var(--primary-dark); margin: 3px 0 0; }
+    .brand-badge {
+      display: inline-block; background: #222; color: #fff; font-size: 11px;
+      padding: 2px 8px; border-radius: 99px;
+    }
+    .year-badge {
+      display: inline-block; background: #eef2ff; color: #1d4ed8; font-size: 11px;
+      font-weight: 700; padding: 2px 8px; border-radius: 99px; margin-left: 4px;
+    }
+    .star-btn {
+      background: #f8f9fa; border: 1px solid #ddd; border-radius: 10px;
+      padding: 6px 10px; font-size: 18px; cursor: pointer; line-height: 1;
+    }
+    .star-btn.starred { background: #fff8e1; border-color: var(--star); }
+
+    .size-box {
+      background: #f0f7ff; border: 1px solid #cfe2ff; border-radius: 8px;
+      padding: 8px 10px; font-size: 13px; margin-bottom: 8px; color: #1a1a1a;
+    }
+    .compat-label { font-size: 12px; font-weight: 700; color: #198754; margin-bottom: 6px; }
+    .compat-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+    .compat-tag {
+      background: #e8f5e9; color: #1b5e20; border: 1px solid #c8e6c9;
+      padding: 5px 9px; border-radius: 8px; font-size: 12.5px; font-weight: 700;
+    }
+    .compat-tag.current { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    .cross-btn {
+      background: #fff8e7; color: #7a4f01; border: 1px solid #ffda85;
+      border-radius: 8px; padding: 6px 10px; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .cross-list {
+      margin-top: 8px; background: #fffdf5; border: 1px dashed #e0b04b;
+      border-radius: 8px; padding: 8px 10px; font-size: 12px; display: none; line-height: 1.5;
+    }
+
+    .btn {
+      width: 100%; padding: 14px; border: none; border-radius: 10px; font-size: 15px;
+      font-weight: 800; cursor: pointer; margin-top: 8px; display: block; text-align: center; text-decoration: none;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-capture { background: #0d6efd; color: #fff; }
+    .btn-google { background: #198754; color: #fff; }
+
+    #photoPreview {
+      width: 100%; max-height: 320px; object-fit: contain; border-radius: 10px;
+      margin-top: 10px; display: none; background: #111;
+    }
+    .lookup-box {
+      margin-top: 12px; background: #f0f7ff; border: 1px solid #b6d4fe;
+      border-radius: 10px; padding: 12px;
+    }
+    .lookup-box input {
+      width: 100%; padding: 11px 12px; border: 2px solid #0d6efd; border-radius: 8px;
+      font-size: 15px; margin-top: 8px; background: #fff;
+    }
+    .empty-msg { text-align: center; color: var(--muted); padding: 24px 12px; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ร้านชินโฟน ช็อป เช็กฟิล์มกระจก <span style="font-size:11px; background:rgba(255,255,255,0.2); padding:3px 8px; border-radius:99px;">19 แบรนด์</span></h1>
+  <p>iPhone 3–18 Pro Max • เลือกขนาดจอ • ติดดาว • ถ่ายรูปฝาหลัง</p>
+</header>
+
+<div class="tabs">
+  <button class="tab-btn active" onclick="switchTab('search', this)">🔍 ค้นหารุ่น</button>
+  <button class="tab-btn" onclick="switchTab('fav', this)">⭐ ติดดาว (<span id="favCount">0</span>)</button>
+  <button class="tab-btn" onclick="switchTab('back', this)">📷 ถ่ายรูปฝาหลัง</button>
+</div>
+
+<div class="container">
+
+  <div id="tab-search" class="panel active">
+    <div class="search-box">
+      <input type="text" id="modelInput" placeholder="พิมพ์ชื่อรุ่น เช่น iPhone 3, 18 Pro Max, A5 2020..." oninput="renderResults()" />
+      <button class="clear-btn" onclick="clearSearch()">ล้าง</button>
+    </div>
+
+    <div class="all-btn-wrap">
+      <button class="btn-all active" id="btnAll" onclick="selectAllModels()">🌐 ทั้งหมด (แสดงทุกแบรนด์ & ทุกขนาดจอ)</button>
+    </div>
+
+    <div class="zone-title zone-size">
+      <span>📏 เลือกขนาดหน้าจอ (กรองเฉพาะทรงจอที่เข้ากันได้)</span>
+      <span style="font-size:11px;" id="activeSizeLabel">ทั้งหมด</span>
+    </div>
+    <div class="size-grid" id="sizeChips"></div>
+
+    <div class="zone-title zone-hot">
+      <span>🔥 โซนขายดี / ติดบ่อย (ยอดนิยม)</span>
+      <span style="font-size:11px;">แตะเลือกแบรนด์</span>
+    </div>
+    <div class="brand-grid" id="hotBrands"></div>
+
+    <div class="zone-title zone-other">
+      <span>📂 แบรนด์อื่นๆ ตั้งแต่รุ่นแรก (15 แบรนด์)</span>
+      <span style="font-size:11px;">แตะเลือกแบรนด์</span>
+    </div>
+    <div class="brand-grid" id="otherBrands"></div>
+
+    <div class="result-bar">
+      <span id="resultSummary">แสดงทั้งหมด</span>
+      <span>แยกติ่ง/รูกล้อง • ไม่ปน iPhone</span>
+    </div>
+    <div id="searchResults"></div>
+  </div>
+
+  <div id="tab-fav" class="panel">
+    <div class="zone-title zone-hot">
+      <span>⭐ รุ่นติดดาวหน้าร้าน (กดดาวเพื่อเพิ่ม/ลบ)</span>
+    </div>
+    <div id="favResults"></div>
+  </div>
+
+  <div id="tab-back" class="panel">
+    <div class="card">
+      <h3 style="margin:0 0 6px; font-size:16px;">📷 ถ่ายรูปฝาหลัง</h3>
+      <p style="margin:0 0 10px; font-size:12px; color:#555;">กดปุ่มด้านล่างเพื่อเปิดกล้องถ่ายรูปฝาหลังได้ทันที หรือกดเปิด Google Lens</p>
+
+      <input type="file" id="directCameraInput" accept="image/*" capture="environment" style="display:none;" onchange="handleDirectPhoto(event)" />
+      <button class="btn btn-primary" onclick="document.getElementById('directCameraInput').click()">📷 กดถ่ายรูปฝาหลังทันที</button>
+
+      <a class="btn btn-google" href="https://lens.google.com/" target="_blank" rel="noopener noreferrer">🔍 เปิด Google Lens</a>
+
+      <img id="photoPreview" alt="รูปฝาหลังที่ถ่าย" />
+
+      <div class="lookup-box">
+        <b style="font-size:13px; color:#084298;">🔎 ได้ชื่อรุ่นแล้ว พิมพ์ค้นหารุ่นและขนาดหน้าจอที่นี่:</b>
+        <input type="text" id="backModelInput" placeholder="พิมพ์ชื่อรุ่น เช่น A15, A5 2020, Y17s..." />
+        <button class="btn btn-capture" onclick="searchFromBack()">✅ ค้นหารุ่นในระบบ</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+const FILM_DB = [
+  { id: "ip-18pm", brand: "iPhone", hot: true, year: "2026", size: "6.9 นิ้ว", sizeGroup: "6.8-6.9", notchType: "punch", spec: "จอตรงขอบบางพิเศษ เจาะรู Dynamic Island รุ่นล่าสุด", models: ["iPhone 18 Pro Max"] },
+  { id: "ip-18p-18", brand: "iPhone", hot: true, year: "2026", size: "6.3 นิ้ว", sizeGroup: "6.0-6.4", notchType: "punch", spec: "จอตรงขอบบาง เจาะรู Dynamic Island", models: ["iPhone 18 Pro", "iPhone 18"] },
+  { id: "ip-17pm-16pm", brand: "iPhone", hot: true, year: "2024-2025", size: "6.9 นิ้ว", sizeGroup: "6.8-6.9", notchType: "punch", spec: "จอตรงขอบบาง เจาะรู Dynamic Island", models: ["iPhone 17 Pro Max", "iPhone 16 Pro Max"] },
+  { id: "ip-17p-17", brand: "iPhone", hot: true, year: "2024-2025", size: "6.3 นิ้ว", sizeGroup: "6.0-6.4", notchType: "punch", spec: "จอตรงขอบบาง เจาะรู Dynamic Island", models: ["iPhone 17 Pro", "iPhone 17", "iPhone 16 Pro"] },
+  { id: "ip-15-16", brand: "iPhone", hot: true, year: "2022-2024", size: "6.1 นิ้ว", sizeGroup: "6.0-6.4", notchType: "punch", spec: "จอตรง Dynamic Island ขอบเท่ากัน", models: ["iPhone 16", "iPhone 15", "iPhone 15 Pro", "iPhone 14 Pro"] },
+  { id: "ip-15plus-16plus", brand: "iPhone", hot: true, year: "2022-2024", size: "6.7 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง Dynamic Island", models: ["iPhone 16 Plus", "iPhone 15 Plus", "iPhone 15 Pro Max", "iPhone 14 Pro Max"] },
+  { id: "ip-13-14", brand: "iPhone", hot: true, year: "2021-2025", size: "6.1 นิ้ว", sizeGroup: "6.0-6.4", notchType: "notch", spec: "จอตรง ติ่งเล็ก (Notch แคบ)", models: ["iPhone 16e", "iPhone 14", "iPhone 13", "iPhone 13 Pro"] },
+  { id: "ip-13pm-14plus", brand: "iPhone", hot: true, year: "2021-2022", size: "6.7 นิ้ว", sizeGroup: "6.6-6.7", notchType: "notch", spec: "จอตรง ติ่งเล็ก (Notch แคบ)", models: ["iPhone 14 Plus", "iPhone 13 Pro Max"] },
+  { id: "ip-12-12pro", brand: "iPhone", hot: true, year: "2020", size: "6.1 นิ้ว", sizeGroup: "6.0-6.4", notchType: "notch", spec: "จอตรง ติ่งกว้าง ขอบเหลี่ยม", models: ["iPhone 12", "iPhone 12 Pro"] },
+  { id: "ip-12pm", brand: "iPhone", hot: true, year: "2020", size: "6.7 นิ้ว", sizeGroup: "6.6-6.7", notchType: "notch", spec: "จอตรง ติ่งกว้าง ขอบเหลี่ยม", models: ["iPhone 12 Pro Max"] },
+  { id: "ip-12mini-13mini", brand: "iPhone", hot: true, year: "2020-2021", size: "5.4 นิ้ว", sizeGroup: "5.0-5.8", notchType: "notch", spec: "จอตรงขนาดเล็ก", models: ["iPhone 13 mini", "iPhone 12 mini"] },
+  { id: "ip-11-xr", brand: "iPhone", hot: true, year: "2018-2019", size: "6.1 นิ้ว", sizeGroup: "6.0-6.4", notchType: "notch", spec: "จอโค้ง 2.5D ติ่งกว้าง", models: ["iPhone 11", "iPhone XR"] },
+  { id: "ip-11p-xs-x", brand: "iPhone", hot: true, year: "2017-2019", size: "5.8 นิ้ว", sizeGroup: "5.0-5.8", notchType: "notch", spec: "จอโค้ง 2.5D ติ่งกว้าง", models: ["iPhone 11 Pro", "iPhone XS", "iPhone X"] },
+  { id: "ip-11pm-xsm", brand: "iPhone", hot: true, year: "2018-2019", size: "6.5 นิ้ว", sizeGroup: "6.5", notchType: "notch", spec: "จอโค้ง 2.5D ติ่งกว้าง (บล็อกเฉพาะ iPhone)", models: ["iPhone 11 Pro Max", "iPhone XS Max"] },
+  { id: "ip-8p-7p", brand: "iPhone", hot: true, year: "2014-2018", size: "5.5 นิ้ว", sizeGroup: "5.0-5.8", notchType: "notch", spec: "จอตรง มีปุ่มโฮม", models: ["iPhone 8 Plus", "iPhone 7 Plus", "iPhone 6s Plus", "iPhone 6 Plus"] },
+  { id: "ip-8-7-6-se", brand: "iPhone", hot: true, year: "2014-2022", size: "4.7 นิ้ว", sizeGroup: "3.5-4.7", notchType: "notch", spec: "จอตรง มีปุ่มโฮม", models: ["iPhone SE (2022)", "iPhone SE (2020)", "iPhone 8", "iPhone 7", "iPhone 6s", "iPhone 6"] },
+  { id: "ip-5-5s-se1", brand: "iPhone", hot: true, year: "2012-2016", size: "4.0 นิ้ว", sizeGroup: "3.5-4.7", notchType: "notch", spec: "จอตรง มีปุ่มโฮมกลม", models: ["iPhone SE (1st Gen)", "iPhone 5s", "iPhone 5c", "iPhone 5"] },
+  { id: "ip-4-4s", brand: "iPhone", hot: true, year: "2010-2011", size: "3.5 นิ้ว", sizeGroup: "3.5-4.7", notchType: "notch", spec: "จอตรงขอบเหลี่ยม มีปุ่มโฮม", models: ["iPhone 4s", "iPhone 4"] },
+  { id: "ip-3-3gs-2g", brand: "iPhone", hot: true, year: "2007-2009", size: "3.5 นิ้ว", sizeGroup: "3.5-4.7", notchType: "notch", spec: "จอตรงรุ่นแรกเริ่ม ฝาหลังโค้ง", models: ["iPhone 3GS", "iPhone 3G", "iPhone 2G (รุ่นแรก)"] },
+
+  { id: "ss-s25u-s26u", brand: "Samsung", hot: true, year: "2024-2026", size: "6.8 - 6.9 นิ้ว", sizeGroup: "6.8-6.9", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["Galaxy S26 Ultra", "Galaxy S25 Ultra", "Galaxy S24 Ultra"] },
+  { id: "ss-s24-s26", brand: "Samsung", hot: true, year: "2023-2026", size: "6.2 นิ้ว", sizeGroup: "6.0-6.4", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["Galaxy S26", "Galaxy S25", "Galaxy S24", "Galaxy S23"] },
+  { id: "ss-s24p-s26p", brand: "Samsung", hot: true, year: "2023-2026", size: "6.7 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["Galaxy S26+", "Galaxy S25+", "Galaxy S24+", "Galaxy S23+"] },
+  { id: "ss-a55-a56", brand: "Samsung", hot: true, year: "2023-2026", size: "6.6 - 6.7 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["Galaxy A56 5G", "Galaxy A36 5G", "Galaxy A55 5G", "Galaxy A35 5G", "Galaxy A54 5G"] },
+  { id: "ss-a15-a25", brand: "Samsung", hot: true, year: "2023-2026", size: "6.5 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["Galaxy A16 5G", "Galaxy A26 5G", "Galaxy A15 4G/5G", "Galaxy A25 5G", "Galaxy A24", "Galaxy M34"] },
+  { id: "ss-a05-a06", brand: "Samsung", hot: true, year: "2023-2025", size: "6.7 นิ้ว", sizeGroup: "6.6-6.7", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["Galaxy A06", "Galaxy A05", "Galaxy A05s", "Galaxy M05"] },
+  { id: "ss-a14-a13", brand: "Samsung", hot: true, year: "2022-2023", size: "6.6 นิ้ว", sizeGroup: "6.6-6.7", notchType: "droplet", spec: "จอตรง ติ่งตัว V", models: ["Galaxy A14 4G/5G", "Galaxy A13 4G", "Galaxy A23", "Galaxy M14"] },
+  { id: "ss-a03-a04", brand: "Samsung", hot: true, year: "2021-2023", size: "6.5 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งตัว V / ติ่งหยดน้ำ", models: ["Galaxy A04", "Galaxy A04s", "Galaxy A04e", "Galaxy A03", "Galaxy A03s", "Galaxy A02s", "Galaxy A12"] },
+  { id: "ss-a50-a30", brand: "Samsung", hot: true, year: "2019", size: "6.4 นิ้ว", sizeGroup: "6.0-6.4", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["Galaxy A50", "Galaxy A50s", "Galaxy A30", "Galaxy A30s", "Galaxy A20"] },
+  { id: "ss-2018-early", brand: "Samsung", hot: true, year: "2010-2018", size: "5.0 - 6.4 นิ้ว", sizeGroup: "5.0-5.8", notchType: "notch", spec: "รุ่นยุคแรกๆ ถึงปี 2018", models: ["Galaxy A7 (2018)", "Galaxy J6+", "Galaxy J4+", "Galaxy Note 9", "Galaxy S9+", "Galaxy S8", "Galaxy S7", "Galaxy S5", "Galaxy S3 (รุ่นแรก S)"] },
+
+  { id: "op-a5-2020-65", brand: "OPPO", hot: true, year: "2019-2020", size: "6.5 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["OPPO A5 (2020)", "OPPO A9 (2020)", "OPPO A31", "OPPO Reno2 F"] },
+  { id: "op-a3x-a60", brand: "OPPO", hot: true, year: "2024-2026", size: "6.67 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["OPPO A5 Pro", "OPPO A3x", "OPPO A3", "OPPO A60", "OPPO A80 5G", "OPPO Reno12 F"] },
+  { id: "op-reno11-13", brand: "OPPO", hot: true, year: "2023-2026", size: "6.7 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอโค้ง 3D เจาะรูกลาง", models: ["OPPO Reno13 Pro", "OPPO Reno13", "OPPO Reno12 Pro", "OPPO Reno12", "OPPO Reno11 Pro", "OPPO Reno11", "OPPO Reno10 Pro"] },
+  { id: "op-a38-a18", brand: "OPPO", hot: true, year: "2022-2024", size: "6.56 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["OPPO A38", "OPPO A18", "OPPO A58 4G", "OPPO A78 5G", "OPPO A57 (2022)", "OPPO A77s"] },
+  { id: "op-a17-a16", brand: "OPPO", hot: true, year: "2021-2023", size: "6.52 - 6.56 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["OPPO A17", "OPPO A17k", "OPPO A16", "OPPO A16k", "OPPO A54s"] },
+  { id: "op-first-2018", brand: "OPPO", hot: true, year: "2008-2018", size: "4.3 - 6.3 นิ้ว", sizeGroup: "5.0-5.8", notchType: "notch", spec: "รุ่นแรกๆ ของ OPPO ถึงปี 2018", models: ["OPPO F9", "OPPO F7", "OPPO A7", "OPPO A5s", "OPPO A3s", "OPPO F1s", "OPPO Find 7", "OPPO Finder (รุ่นแรก)"] },
+
+  { id: "vv-y28-y29", brand: "vivo", hot: true, year: "2024-2026", size: "6.68 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["vivo Y29", "vivo Y28", "vivo Y19s", "vivo Y04"] },
+  { id: "vv-v30-v50", brand: "vivo", hot: true, year: "2023-2026", size: "6.78 นิ้ว", sizeGroup: "6.8-6.9", notchType: "punch", spec: "จอโค้ง 3D เจาะรูกลาง", models: ["vivo V50", "vivo V40", "vivo V40 Pro", "vivo V30", "vivo V30 Pro", "vivo V29"] },
+  { id: "vv-y17s-y27", brand: "vivo", hot: true, year: "2023-2024", size: "6.56 - 6.64 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["vivo Y18", "vivo Y17s", "vivo Y27", "vivo Y27s", "vivo Y36", "vivo Y03"] },
+  { id: "vv-y21-y33s", brand: "vivo", hot: true, year: "2021-2022", size: "6.51 - 6.58 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["vivo Y21", "vivo Y21s", "vivo Y21T", "vivo Y33s", "vivo Y33T", "vivo Y22s", "vivo Y16", "vivo Y02s"] },
+  { id: "vv-y12-y15-y17", brand: "vivo", hot: true, year: "2019-2020", size: "6.35 - 6.53 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["vivo Y20", "vivo Y12s", "vivo Y17", "vivo Y15", "vivo Y12", "vivo Y11", "vivo Y19", "vivo V15"] },
+  { id: "vv-first-2018", brand: "vivo", hot: true, year: "2011-2018", size: "4.7 - 6.41 นิ้ว", sizeGroup: "6.0-6.4", notchType: "notch", spec: "รุ่นแรกๆ ของ vivo ถึงปี 2018", models: ["vivo V11", "vivo V11i", "vivo V9", "vivo Y95", "vivo Y91", "vivo Y81", "vivo V5", "vivo X1 (รุ่นแรก)"] },
+
+  { id: "rm-12pro-14pro", brand: "realme", hot: false, year: "2023-2026", size: "6.7 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอโค้ง 3D เจาะรูกลาง", models: ["realme 14 Pro+", "realme 13 Pro+", "realme 13 Pro", "realme 12 Pro+", "realme 12 Pro", "realme 11 Pro+"] },
+  { id: "rm-c55-c75", brand: "realme", hot: false, year: "2023-2025", size: "6.72 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["realme C75", "realme C67", "realme C55", "realme 11x 5G", "realme Narzo 60x"] },
+  { id: "rm-c11-c21-65", brand: "realme", hot: false, year: "2020-2022", size: "6.5 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["realme C35", "realme C31", "realme C25", "realme C21Y", "realme C21", "realme C15", "realme C12", "realme C11"] },
+  { id: "rm-first-2018", brand: "realme", hot: false, year: "2018-2019", size: "6.1 - 6.5 นิ้ว", sizeGroup: "6.0-6.4", notchType: "droplet", spec: "รุ่นแรกของ realme (realme 1 ปี 2018)", models: ["realme 5 Pro", "realme 5", "realme 3 Pro", "realme 3", "realme 2 Pro", "realme C2", "realme 1 (รุ่นแรก 2018)"] },
+
+  { id: "xm-note12-14", brand: "Xiaomi", hot: false, year: "2023-2026", size: "6.67 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง ขอบบาง เจาะรูกลาง", models: ["Redmi Note 14 4G/5G", "Redmi Note 13 4G/5G", "Redmi Note 12 4G/5G"] },
+  { id: "xm-13c-14c", brand: "Xiaomi", hot: false, year: "2023-2025", size: "6.74 - 6.88 นิ้ว", sizeGroup: "6.8-6.9", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["Redmi 14C", "Redmi 13C", "Redmi A3", "Redmi A3x"] },
+  { id: "xm-9-11-65", brand: "Xiaomi", hot: false, year: "2020-2022", size: "6.43 - 6.53 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["Redmi Note 11", "Redmi Note 10", "Redmi 10", "Redmi 9C", "Redmi 9A", "Redmi 9"] },
+  { id: "xm-first-2018", brand: "Xiaomi", hot: false, year: "2011-2019", size: "3.7 - 6.3 นิ้ว", sizeGroup: "5.0-5.8", notchType: "notch", spec: "ตั้งแต่ Mi 1 รุ่นแรก จนถึงปี 2018-2019", models: ["Redmi Note 8", "Redmi Note 8 Pro", "Redmi Note 7", "Redmi Note 5", "Mi 8 Lite", "Mi 1 (รุ่นแรก)"] },
+
+  { id: "pc-x6-x7", brand: "POCO", hot: false, year: "2024-2026", size: "6.67 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["POCO X7 Pro", "POCO X7", "POCO X6 Pro", "POCO X6", "POCO F6", "POCO F6 Pro", "POCO M6 Pro"] },
+  { id: "pc-c65-c75", brand: "POCO", hot: false, year: "2023-2025", size: "6.74 - 6.88 นิ้ว", sizeGroup: "6.8-6.9", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["POCO C75", "POCO C65", "POCO C61", "POCO M6"] },
+  { id: "pc-first-2022", brand: "POCO", hot: false, year: "2018-2022", size: "6.18 - 6.67 นิ้ว", sizeGroup: "6.0-6.4", notchType: "punch", spec: "ตั้งแต่ POCOPHONE F1 รุ่นแรก (2018)", models: ["POCO X4 Pro", "POCO F3", "POCO X3 Pro", "POCO X3 NFC", "POCO M3", "POCOPHONE F1 (รุ่นแรก 2018)"] },
+
+  { id: "inf-hot40-50", brand: "Infinix", hot: false, year: "2023-2026", size: "6.78 นิ้ว", sizeGroup: "6.8-6.9", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["Infinix Hot 50 Pro", "Infinix Hot 40 Pro", "Infinix Hot 40i", "Infinix Hot 30", "Infinix Note 30"] },
+  { id: "inf-smart8-9", brand: "Infinix", hot: false, year: "2023-2025", size: "6.6 - 6.7 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["Infinix Smart 9", "Infinix Smart 8", "Infinix Smart 8 Pro", "Infinix Hot 50i"] },
+  { id: "inf-first-2022", brand: "Infinix", hot: false, year: "2013-2022", size: "5.0 - 6.82 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "รุ่นแรกๆ ถึงปี 2022", models: ["Infinix Hot 12", "Infinix Hot 11S", "Infinix Hot 10", "Infinix Note 8", "Infinix Hot 6 Pro (2018)", "Infinix Zero 1 (รุ่นแรก)"] },
+
+  { id: "tec-spark20-30", brand: "TECNO", hot: false, year: "2023-2026", size: "6.6 - 6.78 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["TECNO Spark 30C", "TECNO Spark 20", "TECNO Spark 20C", "TECNO Spark Go 2024", "TECNO Pop 8"] },
+  { id: "tec-pova5-6", brand: "TECNO", hot: false, year: "2023-2025", size: "6.78 นิ้ว", sizeGroup: "6.8-6.9", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["TECNO POVA 6", "TECNO POVA 6 Neo", "TECNO POVA 5", "TECNO Spark 20 Pro"] },
+  { id: "tec-first-2022", brand: "TECNO", hot: false, year: "2008-2022", size: "5.0 - 6.8 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "รุ่นแรกๆ ถึงปี 2022", models: ["TECNO POVA 4", "TECNO Spark 8C", "TECNO Spark 7", "TECNO Camon CX (2018)", "TECNO T101 (รุ่นแรก)"] },
+
+  { id: "hn-x9b-x9c", brand: "HONOR", hot: false, year: "2023-2026", size: "6.78 นิ้ว", sizeGroup: "6.8-6.9", notchType: "punch", spec: "จอโค้ง 3D เจาะรูกลาง", models: ["HONOR X9c", "HONOR X9b", "HONOR X9a", "HONOR Magic6 Lite"] },
+  { id: "hn-x7b-x8b", brand: "HONOR", hot: false, year: "2023-2025", size: "6.7 - 6.8 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["HONOR X8b", "HONOR X7b", "HONOR 90 Lite", "HONOR X8a"] },
+  { id: "hn-x5-x6-65", brand: "HONOR", hot: false, year: "2023-2025", size: "6.56 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["HONOR X6b", "HONOR X6a", "HONOR X5 Plus", "HONOR X5"] },
+  { id: "hn-first-2022", brand: "HONOR", hot: false, year: "2013-2022", size: "5.0 - 6.7 นิ้ว", sizeGroup: "6.0-6.4", notchType: "droplet", spec: "ตั้งแต่ HONOR 3C รุ่นแรก ถึงปี 2022", models: ["HONOR X9", "HONOR X8", "HONOR X7", "HONOR 20 Lite", "HONOR 8X (2018)", "HONOR 3C (รุ่นแรก)"] },
+
+  { id: "iq-z7-z9", brand: "iQOO", hot: false, year: "2023-2026", size: "6.64 - 6.78 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["iQOO Z9 5G", "iQOO Z9x", "iQOO Z7 5G", "iQOO Z7x", "iQOO Neo 9 Pro"] },
+  { id: "iq-first-13", brand: "iQOO", hot: false, year: "2019-2026", size: "6.41 - 6.78 นิ้ว", sizeGroup: "6.8-6.9", notchType: "punch", spec: "ตั้งแต่ iQOO รุ่นแรก (2019) ถึง iQOO 13", models: ["iQOO 13", "iQOO 12", "iQOO 11", "iQOO (รุ่นแรก 2019)"] },
+
+  { id: "rmg-8-10", brand: "Red Magic", hot: false, year: "2023-2026", size: "6.8 - 6.85 นิ้ว", sizeGroup: "6.8-6.9", notchType: "punch", spec: "จอตรงเต็มขอบ ไร้รูกล้อง", models: ["Red Magic 10 Pro", "Red Magic 9S Pro", "Red Magic 9 Pro", "Red Magic 8S Pro", "Red Magic 8 Pro"] },
+  { id: "rmg-first-2022", brand: "Red Magic", hot: false, year: "2018-2022", size: "6.0 - 6.8 นิ้ว", sizeGroup: "6.0-6.4", notchType: "notch", spec: "ตั้งแต่ Red Magic รุ่นแรก (2018)", models: ["Red Magic 7", "Red Magic 6", "Red Magic 5G", "Red Magic (รุ่นแรก 2018)"] },
+
+  { id: "op-nord-ce", brand: "OnePlus", hot: false, year: "2023-2026", size: "6.67 - 6.72 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["OnePlus Nord CE 4", "OnePlus Nord CE 4 Lite", "OnePlus Nord CE 3 Lite", "OnePlus Nord 4"] },
+  { id: "op-11-13", brand: "OnePlus", hot: false, year: "2023-2026", size: "6.82 นิ้ว", sizeGroup: "6.8-6.9", notchType: "punch", spec: "จอโค้ง 3D เจาะรูกลาง", models: ["OnePlus 13", "OnePlus 12", "OnePlus 12R", "OnePlus 11"] },
+  { id: "op-first-2022", brand: "OnePlus", hot: false, year: "2014-2022", size: "5.5 - 6.7 นิ้ว", sizeGroup: "5.0-5.8", notchType: "notch", spec: "ตั้งแต่ OnePlus One รุ่นแรก (2014)", models: ["OnePlus Nord 2T", "OnePlus 9", "OnePlus 8T", "OnePlus 6T (2018)", "OnePlus One (รุ่นแรก 2014)"] },
+
+  { id: "nb-neo-music", brand: "nubia", hot: false, year: "2023-2026", size: "6.6 - 6.72 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["nubia Neo 2 5G", "nubia Neo 5G", "nubia Music", "nubia V60 Design"] },
+  { id: "nb-first-2022", brand: "nubia", hot: false, year: "2012-2022", size: "5.0 - 6.67 นิ้ว", sizeGroup: "5.0-5.8", notchType: "notch", spec: "ตั้งแต่ nubia Z5 รุ่นแรก", models: ["nubia Z50", "nubia Z40 Pro", "nubia Z20", "nubia X (2018)", "nubia Z5 (รุ่นแรก)"] },
+
+  { id: "zte-blade-65", brand: "ZTE", hot: false, year: "2023-2026", size: "6.52 - 6.6 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["ZTE Blade A55", "ZTE Blade A54", "ZTE Blade A35", "ZTE Blade V50 Design"] },
+  { id: "zte-first-2022", brand: "ZTE", hot: false, year: "2010-2022", size: "3.5 - 6.67 นิ้ว", sizeGroup: "6.0-6.4", notchType: "droplet", spec: "รุ่นแรกๆ ถึงปี 2022", models: ["ZTE Blade A72", "ZTE Blade V40", "ZTE Axon 20", "ZTE Blade V9 (2018)", "ZTE Blade (รุ่นแรก)"] },
+
+  { id: "gg-pixel8-9", brand: "Google", hot: false, year: "2023-2026", size: "6.2 - 6.3 นิ้ว", sizeGroup: "6.0-6.4", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["Google Pixel 9", "Google Pixel 9 Pro", "Google Pixel 8", "Google Pixel 8a"] },
+  { id: "gg-pixel-xl", brand: "Google", hot: false, year: "2022-2026", size: "6.7 - 6.8 นิ้ว", sizeGroup: "6.8-6.9", notchType: "punch", spec: "จอตรง เจาะรูกลาง", models: ["Google Pixel 9 Pro XL", "Google Pixel 8 Pro", "Google Pixel 7 Pro"] },
+  { id: "gg-first-2022", brand: "Google", hot: false, year: "2016-2022", size: "5.0 - 6.4 นิ้ว", sizeGroup: "5.0-5.8", notchType: "notch", spec: "ตั้งแต่ Pixel รุ่นแรก (2016)", models: ["Google Pixel 7", "Google Pixel 6a", "Google Pixel 4a", "Google Pixel 3 (2018)", "Pixel (รุ่นแรก 2016)"] },
+
+  { id: "nk-g42-c32-65", brand: "Nokia", hot: false, year: "2023-2025", size: "6.5 - 6.56 นิ้ว", sizeGroup: "6.5", notchType: "droplet", spec: "จอตรง ติ่งหยดน้ำ", models: ["Nokia G42 5G", "Nokia C32", "Nokia C22", "Nokia G22", "HMD Pulse Pro"] },
+  { id: "nk-first-2022", brand: "Nokia", hot: false, year: "2000-2022", size: "2.4 - 6.5 นิ้ว", sizeGroup: "5.0-5.8", notchType: "droplet", spec: "รุ่นแรกๆ ถึงปี 2022", models: ["Nokia G21", "Nokia C31", "Nokia 5.4", "Nokia 7.1 (2018)", "Nokia 6 (2017)", "Nokia 3310 (ตำนาน)"] },
+
+  { id: "mt-g54-g85-65", brand: "Motorola", hot: false, year: "2023-2026", size: "6.5 - 6.67 นิ้ว", sizeGroup: "6.5", notchType: "punch", spec: "จอตรง / จอโค้ง เจาะรูกลาง", models: ["Moto G85", "Moto G84 5G", "Moto G54 5G", "Moto G34 5G", "Moto G24"] },
+  { id: "mt-edge", brand: "Motorola", hot: false, year: "2023-2026", size: "6.55 - 6.7 นิ้ว", sizeGroup: "6.6-6.7", notchType: "punch", spec: "จอโค้ง 3D เจาะรูกลาง", models: ["Motorola Edge 50 Pro", "Motorola Edge 50 Fusion", "Motorola Edge 40 Neo"] },
+  { id: "mt-first-2022", brand: "Motorola", hot: false, year: "2004-2022", size: "4.3 - 6.5 นิ้ว", sizeGroup: "6.0-6.4", notchType: "droplet", spec: "รุ่นแรกๆ ถึงปี 2022", models: ["Moto G32", "Moto G22", "Moto E40", "Motorola One (2018)", "Moto G6 Plus (2018)", "RAZR V3 (รุ่นแรก)"] },
+
+  { id: "ln-tab-m11", brand: "Lenovo", hot: false, year: "2023-2026", size: "11.0 นิ้ว", sizeGroup: "7.0+", notchType: "tablet", spec: "แท็บเล็ตจอตรง ขอบสมมาตร", models: ["Lenovo Tab M11", "Lenovo Tab P11 (Gen 2)"] },
+  { id: "ln-tab-m10", brand: "Lenovo", hot: false, year: "2020-2024", size: "10.1 - 10.6 นิ้ว", sizeGroup: "7.0+", notchType: "tablet", spec: "แท็บเล็ตจอตรง", models: ["Lenovo Tab M10 Plus (Gen 3)", "Lenovo Tab M10 (Gen 3)", "Lenovo Tab K10"] },
+  { id: "ln-first-2021", brand: "Lenovo", hot: false, year: "2010-2021", size: "5.0 - 10.1 นิ้ว", sizeGroup: "7.0+", notchType: "tablet", spec: "รุ่นแรกๆ ถึงปี 2021", models: ["Lenovo Tab M8", "Lenovo Tab P11", "Lenovo K5 Pro (2018)", "Lenovo LePhone (รุ่นแรก)"] }
+];
+
+const SIZE_GROUPS = [
+  { key: "3.5-4.7", label: '3.5" - 4.7"' },
+  { key: "5.0-5.8", label: '5.0" - 5.8"' },
+  { key: "6.0-6.4", label: '6.0" - 6.4"' },
+  { key: "6.5", label: 'จอ 6.5" (เช่น A5 2020)' },
+  { key: "6.6-6.7", label: '6.6" - 6.7"' },
+  { key: "6.8-6.9", label: '6.8" - 6.9"' },
+  { key: "7.0+", label: '7.0"+ (แท็บเล็ต)' }
+];
+
+const HOT_BRAND_LIST = ["iPhone", "Samsung", "OPPO", "vivo"];
+const OTHER_BRAND_LIST = [
+  "realme", "Xiaomi", "POCO", "Infinix",
+  "TECNO", "HONOR", "iQOO", "Red Magic",
+  "OnePlus", "nubia", "ZTE", "Google",
+  "Nokia", "Motorola", "Lenovo"
+];
+
+let selectedBrand = "";
+let selectedSize = "";
+let starredIds = JSON.parse(localStorage.getItem("starred_films_v8") || '["ip-15-16","ss-a15-a25","op-a5-2020-65","vv-y17s-y27"]');
+
+function init() {
+  renderSizeChips();
+  renderBrandButtons();
+  syncAllButtonState();
+  updateFavCount();
+  renderResults();
+}
+
+function renderSizeChips() {
+  document.getElementById("sizeChips").innerHTML = SIZE_GROUPS.map(s =>
+    `<button class="size-chip ${selectedSize === s.key ? 'active' : ''}" onclick="toggleSize('${s.key}')">${s.label}</button>`
+  ).join("");
+  document.getElementById("activeSizeLabel").textContent = selectedSize ? selectedSize + " นิ้ว" : "ทั้งหมด";
+}
+
+function toggleSize(key) {
+  selectedSize = (selectedSize === key) ? "" : key;
+  renderSizeChips();
+  syncAllButtonState();
+  renderResults();
+}
+
+function renderBrandButtons() {
+  document.getElementById("hotBrands").innerHTML = HOT_BRAND_LIST.map(b =>
+    `<button class="brand-chip hot ${selectedBrand === b ? 'active' : ''}" onclick="toggleBrand('${b}')">🔥 ${b}</button>`
+  ).join("");
+
+  document.getElementById("otherBrands").innerHTML = OTHER_BRAND_LIST.map(b =>
+    `<button class="brand-chip ${selectedBrand === b ? 'active' : ''}" onclick="toggleBrand('${b}')">${b}</button>`
+  ).join("");
+}
+
+function toggleBrand(brand) {
+  selectedBrand = (selectedBrand === brand) ? "" : brand;
+  renderBrandButtons();
+  syncAllButtonState();
+  renderResults();
+}
+
+function selectAllModels() {
+  selectedBrand = "";
+  selectedSize = "";
+  document.getElementById("modelInput").value = "";
+  renderSizeChips();
+  renderBrandButtons();
+  syncAllButtonState();
+  renderResults();
+}
+
+function clearSearch() {
+  selectAllModels();
+}
+
+function syncAllButtonState() {
+  const btn = document.getElementById("btnAll");
+  if (!selectedBrand && !selectedSize && !document.getElementById("modelInput").value.trim()) {
+    btn.classList.add("active");
+  } else {
+    btn.classList.remove("active");
+  }
+}
+
+function toggleStar(id) {
+  if (starredIds.includes(id)) {
+    starredIds = starredIds.filter(x => x !== id);
+  } else {
+    starredIds.unshift(id);
+  }
+  localStorage.setItem("starred_films_v8", JSON.stringify(starredIds));
+  updateFavCount();
+  renderResults();
+  renderFavResults();
+}
+
+function updateFavCount() {
+  document.getElementById("favCount").textContent = starredIds.length;
+}
+
+function notchText(type) {
+  if (type === "droplet") return "ติ่งหยดน้ำ/ตัว V";
+  if (type === "punch") return "เจาะรู/จอเต็ม";
+  if (type === "tablet") return "แท็บเล็ต";
+  return "ติ่งกว้าง/โฮม";
+}
+
+function toggleCrossBrand(id) {
+  const box = document.getElementById("cross-" + id);
+  if (!box) return;
+  if (box.style.display === "block") {
+    box.style.display = "none";
+    return;
+  }
+  const current = FILM_DB.find(x => x.id === id);
+  if (!current) return;
+
+  const others = FILM_DB.filter(x =>
+    x.id !== id &&
+    x.brand !== "iPhone" &&
+    x.sizeGroup === current.sizeGroup &&
+    x.notchType === current.notchType
+  );
+
+  const items = [];
+  others.forEach(o => {
+    o.models.slice(0, 3).forEach(m => {
+      items.push(`${m} (${o.brand} • ${o.size})`);
+    });
+  });
+
+  box.innerHTML = current.brand === "iPhone"
+    ? `<b>⚠️ บล็อก iPhone:</b> ไม่นำไปเทียบข้ามกับแอนดรอยด์หรือรุ่นที่ทรงติ่ง/เจาะรูไม่เหมือนกันเพื่อป้องกันหยิบฟิล์มผิด`
+    : `<b>🔄 รุ่นอื่นที่ขนาดจอใกล้เคียง (${current.sizeGroup} นิ้ว) และทรงจอเข้ากันได้ (${notchText(current.notchType)}):</b><br>` +
+      (items.length ? items.slice(0, 12).join(" • ") : "ไม่มีรุ่นอื่นที่ทรงหน้าจอเข้ากันได้ในกลุ่มขนาดนี้");
+  box.style.display = "block";
+}
+
+function buildCardHTML(item, keyword = "") {
+  const isStar = starredIds.includes(item.id);
+  const tagsHTML = item.models.map(m => {
+    const isMatch = keyword && m.toLowerCase().includes(keyword);
+    return `<span class="compat-tag ${isMatch ? 'current' : ''}">${m}</span>`;
+  }).join("");
+
+  return `
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <span class="brand-badge">${item.brand} ${item.hot ? '• ขายดี' : ''}</span>
+          <span class="year-badge">ปี ${item.year}</span>
+          <h3 class="model-title">${item.models[0]}</h3>
+        </div>
+        <button class="star-btn ${isStar ? 'starred' : ''}" onclick="toggleStar('${item.id}')" title="ติดดาวรุ่นนี้">
+          ${isStar ? '⭐' : '☆'}
+        </button>
+      </div>
+      <div class="size-box">
+        📏 <b>ขนาดหน้าจอ:</b> <span style="color:var(--primary-dark); font-weight:800;">${item.size}</span> &nbsp;|&nbsp; 📐 ${item.spec}
+      </div>
+      <div class="compat-label">✅ ใช้ฟิล์มกระจกร่วมกันได้ (${item.models.length} รุ่น):</div>
+      <div class="compat-tags">${tagsHTML}</div>
+      <button class="cross-btn" onclick="toggleCrossBrand('${item.id}')">🔄 เทียบขนาดหน้าจอ (${item.size}) กับรุ่น/ค่ายอื่น</button>
+      <div class="cross-list" id="cross-${item.id}"></div>
+    </div>
+  `;
+}
+
+function renderResults() {
+  const kw = document.getElementById("modelInput").value.trim().toLowerCase();
+  syncAllButtonState();
+  const container = document.getElementById("searchResults");
+
+  let filtered = FILM_DB.filter(item => {
+    const matchBrand = !selectedBrand || item.brand.toLowerCase() === selectedBrand.toLowerCase();
+    const matchSize = !selectedSize || (item.brand !== "iPhone" && item.sizeGroup === selectedSize);
+    const matchKw = !kw ||
+      item.brand.toLowerCase().includes(kw) ||
+      item.year.toLowerCase().includes(kw) ||
+      item.size.toLowerCase().includes(kw) ||
+      item.spec.toLowerCase().includes(kw) ||
+      item.models.some(m => m.toLowerCase().includes(kw));
+    return matchBrand && matchSize && matchKw;
+  });
+
+  const parts = [];
+  if (selectedBrand) parts.push("แบรนด์: " + selectedBrand);
+  if (selectedSize) parts.push("ขนาดจอ: " + selectedSize + ' นิ้ว (ไม่รวม iPhone)');
+  if (!parts.length) parts.push("ทั้งหมด");
+
+  document.getElementById("resultSummary").textContent = `${parts.join(" | ")} (พบ ${filtered.length} รายการ)`;
+
+  if (filtered.length === 0) {
+    container.innerHTML = `<div class="empty-msg">ไม่พบรุ่นที่ค้นหา ลองพิมพ์ชื่อรุ่น เช่น <b>iPhone 3</b>, <b>18 Pro Max</b>, <b>A5 2020</b> หรือกดเลือก <b>ขนาดหน้าจอ</b> ด้านบน</div>`;
+    return;
+  }
+
+  filtered.sort((a, b) => (starredIds.includes(b.id) ? 1 : 0) - (starredIds.includes(a.id) ? 1 : 0));
+  container.innerHTML = filtered.map(item => buildCardHTML(item, kw)).join("");
+}
+
+function renderFavResults() {
+  const container = document.getElementById("favResults");
+  const favItems = FILM_DB.filter(item => starredIds.includes(item.id));
+  if (favItems.length === 0) {
+    container.innerHTML = `<div class="empty-msg">ยังไม่มีรุ่นที่ติดดาว<br>กดปุ่มรูปดาว (☆) ที่รุ่นที่ร้านติดบ่อยเพื่อเก็บไว้หน้านี้ครับ</div>`;
+    return;
+  }
+  container.innerHTML = favItems.map(item => buildCardHTML(item)).join("");
+}
+
+function switchTab(tabName, btn) {
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+  document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+  btn.classList.add("active");
+  document.getElementById("tab-" + tabName).classList.add("active");
+
+  if (tabName === "fav") renderFavResults();
+}
+
+function handleDirectPhoto(event) {
+  const file = event.target.files && event.target.files[0];
+  if (!file) return;
+  const img = document.getElementById("photoPreview");
+  img.src = URL.createObjectURL(file);
+  img.style.display = "block";
+}
+
+function searchFromBack() {
+  const val = document.getElementById("backModelInput").value.trim();
+  if (!val) return;
+  document.getElementById("modelInput").value = val;
+  selectedBrand = "";
+  selectedSize = "";
+  renderSizeChips();
+  renderBrandButtons();
+  renderResults();
+  switchTab("search", document.querySelector(".tab-btn"));
+}
+
+init();
+</script>
+</body>
+</html>
