@@ -1,0 +1,1067 @@
+[
+  {
+    "id": "ip-16-15",
+    "brand": "iPhone",
+    "category": "phone",
+    "year": "2023-2024",
+    "size": "6.1 นิ้ว",
+    "sizeGroup": "6.0-6.4",
+    "filmGroup": "กลุ่มฟิล์ม iPhone 15 / iPhone 16 (6.1 นิ้ว)",
+    "status": "shared",
+    "physical": "จอแบน • ตัวเครื่องขอบตรง • กล้องหน้า Dynamic Island • ขอบจอบางเท่ากัน",
+    "models": [
+      "iPhone 16",
+      "iPhone 15"
+    ],
+    "note": "ยืนยันสัดส่วนหน้าจอและตำแหน่ง Dynamic Island 6.1 นิ้วตรงกัน ใช้ร่วมกันได้"
+  },
+  {
+    "id": "ip-14-13-13pro",
+    "brand": "iPhone",
+    "category": "phone",
+    "year": "2021-2022",
+    "size": "6.1 นิ้ว",
+    "sizeGroup": "6.0-6.4",
+    "filmGroup": "กลุ่มฟิล์ม iPhone 13 / iPhone 14 (6.1 นิ้ว)",
+    "status": "shared",
+    "physical": "จอแบน • ตัวเครื่องขอบตรง • ติ่งเล็ก (Notch แคบ)",
+    "models": [
+      "iPhone 14",
+      "iPhone 13",
+      "iPhone 13 Pro"
+    ],
+    "note": "ขนาด 6.1 นิ้วและติ่งบนสัดส่วนใกล้เคียงกัน ใช้ฟิล์มร่วมกันได้"
+  },
+  {
+    "id": "ip-12-12pro",
+    "brand": "iPhone",
+    "category": "phone",
+    "year": "2020",
+    "size": "6.1 นิ้ว",
+    "sizeGroup": "6.0-6.4",
+    "filmGroup": "กลุ่มฟิล์ม iPhone 12 / iPhone 12 Pro (6.1 นิ้ว)",
+    "status": "shared",
+    "physical": "จอแบน • ตัวเครื่องขอบตรง • ติ่งกว้าง 6.1 นิ้ว",
+    "models": [
+      "iPhone 12",
+      "iPhone 12 Pro"
+    ],
+    "note": "ยืนยันสัดส่วน 6.1 นิ้ว ติ่งกว้างตรงกัน ใช้ร่วมกันได้"
+  },
+  {
+    "id": "ip-11-xr",
+    "brand": "iPhone",
+    "category": "phone",
+    "year": "2018-2019",
+    "size": "6.1 นิ้ว",
+    "sizeGroup": "6.0-6.4",
+    "filmGroup": "กลุ่มฟิล์ม iPhone 11 / iPhone XR (6.1 นิ้ว)",
+    "status": "shared",
+    "physical": "จอโค้ง 2.5D • ตัวเครื่องขอบโค้งมน • ติ่งกว้าง 6.1 นิ้ว",
+    "models": [
+      "iPhone 11",
+      "iPhone XR"
+    ],
+    "note": "ยืนยันสัดส่วนจอ 6.1 นิ้วและขอบโค้ง 2.5D ตรงกัน ใช้ร่วมกันได้"
+  },
+  {
+    "id": "ip-8-7-6s-6-se",
+    "brand": "iPhone",
+    "category": "phone",
+    "year": "2014-2022",
+    "size": "4.7 นิ้ว",
+    "sizeGroup": "3.5-4.7",
+    "filmGroup": "กลุ่มฟิล์ม iPhone 4.7 นิ้ว (มีปุ่มโฮม)",
+    "status": "shared",
+    "physical": "จอแบน • มีปุ่มโฮม • ขอบบน-ล่างสมมาตร 4.7 นิ้ว",
+    "models": [
+      "iPhone SE (2022)",
+      "iPhone SE (2020)",
+      "iPhone 8",
+      "iPhone 7",
+      "iPhone 6s",
+      "iPhone 6"
+    ],
+    "note": "ยืนยันสัดส่วน 4.7 นิ้วและตำแหน่งปุ่มโฮม/ลำโพงบนตรงกัน ใช้ร่วมกันได้"
+  },
+  {
+    "id": "ip-18-17-unverified",
+    "brand": "iPhone",
+    "category": "phone",
+    "year": "2025-2026",
+    "size": "6.3 - 6.9 นิ้ว",
+    "sizeGroup": "6.8-6.9",
+    "filmGroup": "กลุ่ม iPhone 17 / iPhone 18 ซีรีส์",
+    "status": "unverified",
+    "physical": "ข้อมูลความเข้ากันได้ข้ามรุ่นยังไม่ยืนยันในฐานข้อมูล",
+    "models": [
+      "iPhone 17",
+      "iPhone 17 Pro",
+      "iPhone 17 Pro Max",
+      "iPhone 18",
+      "iPhone 18 Pro",
+      "iPhone 18 Pro Max"
+    ],
+    "note": "ยังไม่พบข้อมูลฟิล์มที่ยืนยันแล้วสำหรับการจับคู่ข้ามรุ่น โปรดตรวจสอบขนาดจริงของแต่ละรุ่น"
+  },
+  {
+    "id": "ss-a15-4g-5g",
+    "brand": "Samsung",
+    "category": "phone",
+    "year": "2023-2024",
+    "size": "6.5 นิ้ว",
+    "sizeGroup": "6.5",
+    "filmGroup": "กลุ่มฟิล์ม Galaxy A15 (6.5 นิ้ว)",
+    "status": "shared",
+    "physical": "จอแบน • ตัวเครื่องขอบแบน • ติ่งหยดน้ำ 6.5 นิ้ว",
+    "models": [
+      "Galaxy A15 4G",
+      "Galaxy A15 5G"
+    ],
+    "note": "ใช้ร่วมกันได้เฉพาะ A15 (6.5 นิ้ว) แยกจาก Galaxy A16 (6.7 นิ้ว)"
+  },
+  {
+    "id": "ss-a16-4g-5g",
+    "brand": "Samsung",
+    "category": "phone",
+    "year": "2024-2025",
+    "size": "6.7 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่มฟิล์ม Galaxy A16 (6.7 นิ้ว)",
+    "status": "shared",
+    "physical": "จอแบน • ตัวเครื่องขอบแบน • ติ่งหยดน้ำ 6.7 นิ้ว",
+    "models": [
+      "Galaxy A16 4G",
+      "Galaxy A16 5G"
+    ],
+    "note": "ใช้ร่วมกันได้ในกลุ่ม Galaxy A16 ขนาด 6.7 นิ้ว"
+  },
+  {
+    "id": "ss-a55",
+    "brand": "Samsung",
+    "category": "phone",
+    "year": "2024",
+    "size": "6.6 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Galaxy A55 5G",
+    "status": "specific",
+    "physical": "จอแบน • ตัวเครื่องขอบโลหะ Key Island • กล้องเจาะรูกลาง 6.6 นิ้ว",
+    "models": [
+      "Galaxy A55 5G"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Galaxy A55 5G"
+  },
+  {
+    "id": "ss-s-a-m-legacy-2026",
+    "brand": "Samsung",
+    "category": "phone",
+    "year": "2010-2026",
+    "size": "5.0 - 6.9 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม Samsung ซีรีส์ S / A / M / Note / Z (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีทั้งจอแบน จอโค้ง และจอพับ • สัดส่วนขอบจอและตำแหน่งกล้องต่างกันตามรุ่น",
+    "models": [
+      "Galaxy S3",
+      "Galaxy S8",
+      "Galaxy Note 9",
+      "Galaxy A50",
+      "Galaxy A54 5G",
+      "Galaxy A56 5G",
+      "Galaxy S24 Ultra",
+      "Galaxy S25 Ultra",
+      "Galaxy S26 Ultra"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่นในชุดนี้ แนะนำตรวจสอบขนาดและรูปทรงหน้าจอก่อนติดฟิล์ม"
+  },
+  {
+    "id": "op-a38-a18",
+    "brand": "OPPO",
+    "category": "phone",
+    "year": "2023",
+    "size": "6.56 นิ้ว",
+    "sizeGroup": "6.5",
+    "filmGroup": "กลุ่มฟิล์ม OPPO A38 / A18 (6.56 นิ้ว)",
+    "status": "shared",
+    "physical": "จอแบน • ขอบตรง • ติ่งหยดน้ำ 6.56 นิ้ว",
+    "models": [
+      "OPPO A38",
+      "OPPO A18"
+    ],
+    "note": "สัดส่วนหน้าจอ 6.56 นิ้วและติ่งหยดน้ำตรงกัน ใช้ร่วมกันได้"
+  },
+  {
+    "id": "op-a-reno-find-2008-2026",
+    "brand": "OPPO",
+    "category": "phone",
+    "year": "2008-2026",
+    "size": "4.3 - 6.8 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม OPPO A / Reno / Find ซีรีส์ (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีทั้งจอแบน จอโค้ง 3D และจอพับ • รูปทรงขอบและตำแหน่งกล้องต่างกันตามรุ่น",
+    "models": [
+      "OPPO Finder",
+      "OPPO F1s",
+      "OPPO A5 (2020)",
+      "OPPO A58 4G",
+      "OPPO A60",
+      "OPPO Reno11",
+      "OPPO Reno12",
+      "OPPO Reno13",
+      "OPPO Reno17"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น โปรดตรวจสอบขนาดหน้าจอและขอบโค้งของแต่ละรุ่น"
+  },
+  {
+    "id": "vv-y-v-x-2011-2026",
+    "brand": "vivo",
+    "category": "phone",
+    "year": "2011-2026",
+    "size": "4.7 - 6.87 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม vivo Y / V / X ซีรีส์ (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีทั้งจอแบนและจอโค้ง 3D • ติ่งหยดน้ำและเจาะรูกลางต่างกันตามรุ่น",
+    "models": [
+      "vivo X1",
+      "vivo Y12",
+      "vivo Y17s",
+      "vivo Y21",
+      "vivo Y27",
+      "vivo Y28",
+      "vivo Y29",
+      "vivo V30",
+      "vivo V50",
+      "vivo V80"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น แนะนำเช็กขนาดขอบจอและรูกล้องหน้าก่อนติด"
+  },
+  {
+    "id": "xm-14-specific",
+    "brand": "Xiaomi",
+    "category": "phone",
+    "year": "2023-2024",
+    "size": "6.36 นิ้ว",
+    "sizeGroup": "6.0-6.4",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Xiaomi 14",
+    "status": "specific",
+    "physical": "จอแบนขอบบางพิเศษ • กล้องเจาะรูกลาง 6.36 นิ้ว",
+    "models": [
+      "Xiaomi 14"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Xiaomi 14"
+  },
+  {
+    "id": "xm-series-2011-2026",
+    "brand": "Xiaomi",
+    "category": "phone",
+    "year": "2011-2026",
+    "size": "4.0 - 6.82 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม Xiaomi Number / T / Ultra ซีรีส์ (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีทั้งจอแบนและจอโค้ง • ความกว้าง-ยาวและตำแหน่งเซ็นเซอร์ต่างกันตามรุ่น",
+    "models": [
+      "Mi 1",
+      "Mi 9",
+      "Xiaomi 13T",
+      "Xiaomi 14T",
+      "Xiaomi 15",
+      "Xiaomi 17",
+      "Xiaomi 18 Pro"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น ห้ามจับคู่จากขนาดจอเพียงอย่างเดียว"
+  },
+  {
+    "id": "rm-c55-specific",
+    "brand": "Realme",
+    "category": "phone",
+    "year": "2023",
+    "size": "6.72 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Realme C55",
+    "status": "specific",
+    "physical": "จอแบนขอบเหลี่ยม • กล้องเจาะรูกลาง 6.72 นิ้ว",
+    "models": [
+      "Realme C55"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Realme C55 (แยกจาก C65 ขนาด 6.67 นิ้ว)"
+  },
+  {
+    "id": "rm-c65-specific",
+    "brand": "Realme",
+    "category": "phone",
+    "year": "2024",
+    "size": "6.67 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Realme C65",
+    "status": "specific",
+    "physical": "จอแบน • กล้องเจาะรูกลาง 6.67 นิ้ว",
+    "models": [
+      "Realme C65"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Realme C65 (แยกจาก C55 ขนาด 6.72 นิ้ว)"
+  },
+  {
+    "id": "rm-c35-specific",
+    "brand": "Realme",
+    "category": "phone",
+    "year": "2022",
+    "size": "6.6 นิ้ว",
+    "sizeGroup": "6.5",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Realme C35",
+    "status": "specific",
+    "physical": "จอแบนขอบเหลี่ยม • ติ่งหยดน้ำ 6.6 นิ้ว",
+    "models": [
+      "Realme C35"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Realme C35"
+  },
+  {
+    "id": "rm-all-2018-2026",
+    "brand": "Realme",
+    "category": "phone",
+    "year": "2018-2026",
+    "size": "6.1 - 6.78 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม Realme 1 - 16 / GT / P / C / Note / Narzo (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีทั้งจอแบนและจอโค้ง • สัดส่วนขอบจอและรูกล้องต่างกันตามรุ่น",
+    "models": [
+      "Realme 1",
+      "Realme 8",
+      "Realme 12",
+      "Realme 14",
+      "Realme 16",
+      "Realme GT 6T",
+      "Realme GT 7",
+      "Realme P3",
+      "Realme P4",
+      "Realme C11",
+      "Realme C67",
+      "Realme Note 50",
+      "Realme Narzo 70"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น โปรดตรวจสอบสเปกตัวเครื่องก่อนติดฟิล์ม"
+  },
+  {
+    "id": "hw-nova12i-specific",
+    "brand": "Huawei",
+    "category": "phone",
+    "year": "2024",
+    "size": "6.7 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Huawei nova 12i",
+    "status": "specific",
+    "physical": "จอแบนขอบบาง • กล้องเจาะรูกลาง 6.7 นิ้ว",
+    "models": [
+      "Huawei nova 12i"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Huawei nova 12i"
+  },
+  {
+    "id": "hw-all-2004-2026",
+    "brand": "Huawei",
+    "category": "phone",
+    "year": "2004-2026",
+    "size": "5.0 - 6.82 นิ้ว",
+    "sizeGroup": "6.8-6.9",
+    "filmGroup": "กลุ่ม Huawei Ascend / P / Pura / Mate / nova / Y (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีทั้งจอแบน จอโค้ง และจอพับ • รูปร่างและตำแหน่งกล้องต่างกันตามรุ่น",
+    "models": [
+      "Huawei Ascend P1",
+      "Huawei P30",
+      "Huawei P40",
+      "Huawei P60",
+      "Huawei Pura 70",
+      "Huawei Pura 80",
+      "Huawei Mate 60",
+      "Huawei Mate 70",
+      "Huawei nova 9",
+      "Huawei nova 11i",
+      "Huawei nova 16s",
+      "Huawei Y70"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น โปรดตรวจสอบรูปทรงหน้าจอและขอบเครื่องก่อน"
+  },
+  {
+    "id": "hn-x9b-specific",
+    "brand": "Honor",
+    "category": "phone",
+    "year": "2023",
+    "size": "6.78 นิ้ว",
+    "sizeGroup": "6.8-6.9",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Honor X9b",
+    "status": "specific",
+    "physical": "จอโค้ง 3D • กล้องเจาะรูกลาง 6.78 นิ้ว",
+    "models": [
+      "Honor X9b"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Honor X9b แบบรองรับจอโค้ง"
+  },
+  {
+    "id": "hn-all-2013-2026",
+    "brand": "Honor",
+    "category": "phone",
+    "year": "2013-2026",
+    "size": "5.0 - 6.8 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม Honor X / Number / Magic / Play (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีทั้งจอแบน จอโค้ง และจอพับ • ขนาดขอบจอและตำแหน่งกล้องต่างกันตามรุ่น",
+    "models": [
+      "Honor 3C",
+      "Honor 70",
+      "Honor 90",
+      "Honor 200",
+      "Honor 300",
+      "Honor 400",
+      "Honor X7b",
+      "Honor X8b",
+      "Honor X9c",
+      "Honor X9e",
+      "Honor Magic 6",
+      "Honor Magic 7",
+      "Honor Magic V6"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น แนะนำใช้ฟิล์มตรงรุ่น"
+  },
+  {
+    "id": "pc-x6-x7-unverified",
+    "brand": "POCO",
+    "category": "phone",
+    "year": "2024-2025",
+    "size": "6.67 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่มฟิล์ม POCO X6 / POCO X7",
+    "status": "unverified",
+    "physical": "ขนาดจอ 6.67 นิ้ว • กล้องเจาะรูกลาง • ความโค้งขอบจอและตัวเครื่องต่างกัน",
+    "models": [
+      "POCO X6",
+      "POCO X7"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น แม้ขนาด 6.67 นิ้วใกล้เคียงกัน แต่ขอบจอและตัวเครื่องต่างกัน"
+  },
+  {
+    "id": "pc-all-2018-2026",
+    "brand": "POCO",
+    "category": "phone",
+    "year": "2018-2026",
+    "size": "6.18 - 6.88 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม POCO F / X / M / C ซีรีส์ (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "สัดส่วนขอบจอและตำแหน่งเซ็นเซอร์แตกต่างกันตามรุ่น",
+    "models": [
+      "POCOPHONE F1",
+      "POCO F3",
+      "POCO F5",
+      "POCO F6",
+      "POCO F7",
+      "POCO X3",
+      "POCO X5",
+      "POCO X6 Pro",
+      "POCO X7 Pro",
+      "POCO X8 Pro",
+      "POCO M4",
+      "POCO M6",
+      "POCO M7",
+      "POCO C40",
+      "POCO C65",
+      "POCO C75"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น ห้ามจับคู่จากขนาดจอเพียงอย่างเดียว"
+  },
+  {
+    "id": "rd-note13-4g-specific",
+    "brand": "Redmi",
+    "category": "phone",
+    "year": "2024",
+    "size": "6.67 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Redmi Note 13 (4G)",
+    "status": "specific",
+    "physical": "จอแบน • กล้องเจาะรูกลาง 6.67 นิ้ว",
+    "models": [
+      "Redmi Note 13 (4G)"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Redmi Note 13 (4G) แยกจาก Note 13 Pro (จอโค้ง)"
+  },
+  {
+    "id": "rd-13c-specific",
+    "brand": "Redmi",
+    "category": "phone",
+    "year": "2023",
+    "size": "6.74 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Redmi 13C",
+    "status": "specific",
+    "physical": "จอแบน • ติ่งหยดน้ำ 6.74 นิ้ว",
+    "models": [
+      "Redmi 13C"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Redmi 13C (6.74 นิ้ว)"
+  },
+  {
+    "id": "rd-14c-specific",
+    "brand": "Redmi",
+    "category": "phone",
+    "year": "2024",
+    "size": "6.88 นิ้ว",
+    "sizeGroup": "6.8-6.9",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Redmi 14C",
+    "status": "specific",
+    "physical": "จอแบน • ติ่งหยดน้ำ 6.88 นิ้ว",
+    "models": [
+      "Redmi 14C"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Redmi 14C (6.88 นิ้ว)"
+  },
+  {
+    "id": "rd-all-2013-2026",
+    "brand": "Redmi",
+    "category": "phone",
+    "year": "2013-2026",
+    "size": "4.7 - 6.88 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม Redmi / Redmi Note / Redmi A ซีรีส์ (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีทั้งจอแบนและจอโค้ง • ติ่งหยดน้ำและเจาะรูกลางต่างกันตามรุ่น",
+    "models": [
+      "Redmi 1",
+      "Redmi 9",
+      "Redmi 12",
+      "Redmi 13",
+      "Redmi 14",
+      "Redmi Note 8",
+      "Redmi Note 10",
+      "Redmi Note 11",
+      "Redmi Note 12",
+      "Redmi Note 14",
+      "Redmi Note 17",
+      "Redmi A1",
+      "Redmi A3",
+      "Redmi A5"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น โปรดตรวจสอบชื่อรุ่นย่อยและสัดส่วนหน้าจอก่อนติด"
+  },
+  {
+    "id": "nt-phone2a-specific",
+    "brand": "Nothing",
+    "category": "phone",
+    "year": "2024",
+    "size": "6.7 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Nothing Phone (2a)",
+    "status": "specific",
+    "physical": "จอแบนขอบเท่ากัน • กล้องเจาะรูกลาง 6.7 นิ้ว",
+    "models": [
+      "Nothing Phone (2a)"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Nothing Phone (2a)"
+  },
+  {
+    "id": "nt-all-2022-2026",
+    "brand": "Nothing",
+    "category": "phone",
+    "year": "2022-2026",
+    "size": "6.55 - 6.77 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม Nothing Phone / CMF Phone (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "จอแบนขอบเท่ากัน • สัดส่วนความกว้าง-ยาวตัวเครื่องต่างกันตามรุ่น",
+    "models": [
+      "Nothing Phone (1)",
+      "Nothing Phone (2)",
+      "Nothing Phone (2a) Plus",
+      "Nothing Phone (3)",
+      "Nothing Phone (3a)",
+      "Nothing Phone (4a)",
+      "CMF Phone 1",
+      "CMF Phone 2"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น แนะนำใช้ฟิล์มตรงรุ่น"
+  },
+  {
+    "id": "gp-pixel8-specific",
+    "brand": "Google Pixel",
+    "category": "phone",
+    "year": "2023",
+    "size": "6.2 นิ้ว",
+    "sizeGroup": "6.0-6.4",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Google Pixel 8",
+    "status": "specific",
+    "physical": "จอแบนมุมโค้ง • กล้องเจาะรูกลาง 6.2 นิ้ว",
+    "models": [
+      "Google Pixel 8"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Google Pixel 8"
+  },
+  {
+    "id": "gp-pixel8a-specific",
+    "brand": "Google Pixel",
+    "category": "phone",
+    "year": "2024",
+    "size": "6.1 นิ้ว",
+    "sizeGroup": "6.0-6.4",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Google Pixel 8a",
+    "status": "specific",
+    "physical": "จอแบนขอบหนากว่า Pixel 8 • กล้องเจาะรูกลาง 6.1 นิ้ว",
+    "models": [
+      "Google Pixel 8a"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Google Pixel 8a แยกจาก Pixel 8"
+  },
+  {
+    "id": "gp-all-2016-2026",
+    "brand": "Google Pixel",
+    "category": "phone",
+    "year": "2016-2026",
+    "size": "5.0 - 6.8 นิ้ว",
+    "sizeGroup": "6.0-6.4",
+    "filmGroup": "กลุ่ม Google Pixel รุ่นอื่นๆ (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีทั้งจอแบน จอโค้ง และจอพับ • สัดส่วนขอบและรูกล้องต่างกันตามรุ่น",
+    "models": [
+      "Pixel (2016)",
+      "Pixel 4a",
+      "Pixel 5",
+      "Pixel 6",
+      "Pixel 6a",
+      "Pixel 7",
+      "Pixel 7a",
+      "Pixel 8 Pro",
+      "Pixel 9",
+      "Pixel 9a",
+      "Pixel 9 Pro",
+      "Pixel 9 Pro XL",
+      "Pixel 10",
+      "Pixel 10a",
+      "Pixel 10 Pro",
+      "Pixel 11",
+      "Pixel 11 Pro",
+      "Pixel 11 Pro XL",
+      "Pixel 11 Pro Fold"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น โปรดตรวจสอบขนาดและรุ่นย่อยก่อนติด"
+  },
+  {
+    "id": "mt-g54-specific",
+    "brand": "Motorola",
+    "category": "phone",
+    "year": "2023",
+    "size": "6.5 นิ้ว",
+    "sizeGroup": "6.5",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Motorola Moto G54",
+    "status": "specific",
+    "physical": "จอแบน • กล้องเจาะรูกลาง 6.5 นิ้ว",
+    "models": [
+      "Motorola Moto G54"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Motorola Moto G54"
+  },
+  {
+    "id": "mt-all-1983-2026",
+    "brand": "Motorola",
+    "category": "phone",
+    "year": "1983-2026",
+    "size": "5.0 - 6.9 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม Motorola DynaTAC / Moto G / Edge / Razr (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีทั้งจอแบน จอโค้ง และจอพับ • สัดส่วนหน้าจอต่างกันตามรุ่นย่อย",
+    "models": [
+      "Motorola DynaTAC 8000X",
+      "Moto G14",
+      "Moto G24",
+      "Moto G34",
+      "Moto G84",
+      "Moto Edge 30",
+      "Moto Edge 40",
+      "Moto Edge 50",
+      "Moto Edge 60",
+      "Motorola Razr 40",
+      "Motorola Razr 50",
+      "Motorola Razr 60",
+      "Motorola Razr 70 Ultra",
+      "Motorola Razr Ultra (2026)",
+      "Motorola Signature 27"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น โปรดตรวจสอบรูปทรงหน้าจอและขอบเครื่องก่อน"
+  },
+  {
+    "id": "sn-xperia10v-specific",
+    "brand": "Sony",
+    "category": "phone",
+    "year": "2023",
+    "size": "6.1 นิ้ว",
+    "sizeGroup": "6.0-6.4",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Sony Xperia 10 V",
+    "status": "specific",
+    "physical": "จอแบนอัตราส่วน 21:9 • ขอบบน-ล่างไม่มีติ่ง 6.1 นิ้ว",
+    "models": [
+      "Sony Xperia 10 V"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Sony Xperia 10 V (สัดส่วนแคบยาวเฉพาะรุ่น)"
+  },
+  {
+    "id": "sn-all-2001-2026",
+    "brand": "Sony",
+    "category": "phone",
+    "year": "2001-2026",
+    "size": "4.0 - 6.5 นิ้ว",
+    "sizeGroup": "6.0-6.4",
+    "filmGroup": "กลุ่ม Sony Ericsson / Xperia 1 / 5 / 10 (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "สัดส่วนจอ 21:9 และ 19.5:9 แตกต่างกันตามรุ่นและปีที่ผลิต",
+    "models": [
+      "Sony Ericsson T68i",
+      "Xperia Z",
+      "Xperia 1 II",
+      "Xperia 1 V",
+      "Xperia 1 VI",
+      "Xperia 5 IV",
+      "Xperia 5 V",
+      "Xperia 10 II",
+      "Xperia 10 VI",
+      "Xperia PRO-I"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น โปรดตรวจสอบขนาดและสัดส่วนหน้าจอก่อนติด"
+  },
+  {
+    "id": "nk-g42-specific",
+    "brand": "Nokia",
+    "category": "phone",
+    "year": "2023",
+    "size": "6.56 นิ้ว",
+    "sizeGroup": "6.5",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Nokia G42 5G",
+    "status": "specific",
+    "physical": "จอแบน • ติ่งหยดน้ำ 6.56 นิ้ว",
+    "models": [
+      "Nokia G42 5G"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Nokia G42 5G"
+  },
+  {
+    "id": "nk-all-1992-2026",
+    "brand": "Nokia",
+    "category": "phone",
+    "year": "1992-2026",
+    "size": "2.0 - 6.67 นิ้ว",
+    "sizeGroup": "6.5",
+    "filmGroup": "กลุ่ม Nokia 1011 / Lumia / G / C / X (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีหลายยุคและหลายขนาดหน้าจอ • สัดส่วนขอบจอและติ่งต่างกันตามรุ่น",
+    "models": [
+      "Nokia 1011",
+      "Nokia 3310",
+      "Nokia N95",
+      "Lumia 1020",
+      "Nokia G10",
+      "Nokia G21",
+      "Nokia G22",
+      "Nokia C12",
+      "Nokia C22",
+      "Nokia C32",
+      "Nokia X10",
+      "Nokia X30"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น โปรดตรวจสอบรุ่นและขนาดหน้าจอก่อนติด"
+  },
+  {
+    "id": "as-zenfone10-specific",
+    "brand": "Asus",
+    "category": "phone",
+    "year": "2023",
+    "size": "5.9 นิ้ว",
+    "sizeGroup": "5.0-5.8",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Asus Zenfone 10",
+    "status": "specific",
+    "physical": "จอแบนขนาดกะทัดรัด • กล้องเจาะรูมุมซ้ายบน 5.9 นิ้ว",
+    "models": [
+      "Asus Zenfone 10"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Asus Zenfone 10"
+  },
+  {
+    "id": "as-all-2014-2026",
+    "brand": "Asus",
+    "category": "phone",
+    "year": "2014-2026",
+    "size": "5.0 - 6.78 นิ้ว",
+    "sizeGroup": "6.0-6.4",
+    "filmGroup": "กลุ่ม Asus Zenfone / ROG Phone (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "สัดส่วนขอบบน-ล่างและตำแหน่งกล้องหน้าต่างกันตามรุ่น",
+    "models": [
+      "Zenfone 5",
+      "Zenfone 7",
+      "Zenfone 8",
+      "Zenfone 9",
+      "Zenfone 11 Ultra",
+      "ROG Phone 3",
+      "ROG Phone 6",
+      "ROG Phone 7",
+      "ROG Phone 8",
+      "ROG Phone 9"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น แนะนำใช้ฟิล์มตรงรุ่น"
+  },
+  {
+    "id": "ln-k15-specific",
+    "brand": "Lenovo",
+    "category": "phone",
+    "year": "2021",
+    "size": "6.5 นิ้ว",
+    "sizeGroup": "6.5",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Lenovo K15",
+    "status": "specific",
+    "physical": "จอแบน • ติ่งหยดน้ำ 6.5 นิ้ว",
+    "models": [
+      "Lenovo K15"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Lenovo K15"
+  },
+  {
+    "id": "ln-all-2012-2026",
+    "brand": "Lenovo",
+    "category": "phone",
+    "year": "2012-2026",
+    "size": "5.0 - 6.92 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม Lenovo K / Vibe / Legion ซีรีส์ (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "สัดส่วนหน้าจอและตำแหน่งกล้องแตกต่างกันตามรุ่น",
+    "models": [
+      "Lenovo K800",
+      "Lenovo Vibe Z",
+      "Lenovo K12",
+      "Lenovo K13",
+      "Lenovo K14",
+      "Lenovo Legion Phone Duel",
+      "Lenovo Legion Y70"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น โปรดตรวจสอบขนาดและรุ่นย่อยก่อนติด"
+  },
+  {
+    "id": "if-hot40-specific",
+    "brand": "Infinix",
+    "category": "phone",
+    "year": "2023",
+    "size": "6.78 นิ้ว",
+    "sizeGroup": "6.8-6.9",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Infinix Hot 40",
+    "status": "specific",
+    "physical": "จอแบน • กล้องเจาะรูกลาง 6.78 นิ้ว",
+    "models": [
+      "Infinix Hot 40"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Infinix Hot 40"
+  },
+  {
+    "id": "if-all-2013-2026",
+    "brand": "Infinix",
+    "category": "phone",
+    "year": "2013-2026",
+    "size": "5.0 - 6.78 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม Infinix Smart / Hot / Note / GT ซีรีส์ (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีทั้งจอแบนและจอโค้ง • ติ่งหยดน้ำและเจาะรูกลางต่างกันตามรุ่น",
+    "models": [
+      "Infinix Zero 1",
+      "Infinix Smart 6",
+      "Infinix Smart 8",
+      "Infinix Smart 9",
+      "Infinix Smart 10",
+      "Infinix Hot 20",
+      "Infinix Hot 30",
+      "Infinix Hot 40i",
+      "Infinix Hot 50",
+      "Infinix Hot 50i",
+      "Infinix Hot 60 Pro",
+      "Infinix Note 12",
+      "Infinix Note 30",
+      "Infinix Note 40",
+      "Infinix Note 50 Pro",
+      "Infinix Note 60 Pro",
+      "Infinix GT 20 Pro",
+      "Infinix GT 30 Pro"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น โปรดตรวจสอบรุ่นย่อยและขนาดหน้าจอก่อนติด"
+  },
+  {
+    "id": "tc-spark20-specific",
+    "brand": "Tecno",
+    "category": "phone",
+    "year": "2023",
+    "size": "6.6 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ Tecno Spark 20",
+    "status": "specific",
+    "physical": "จอแบน • กล้องเจาะรูกลาง 6.6 นิ้ว",
+    "models": [
+      "Tecno Spark 20"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น Tecno Spark 20"
+  },
+  {
+    "id": "tc-all-2006-2026",
+    "brand": "Tecno",
+    "category": "phone",
+    "year": "2006-2026",
+    "size": "5.0 - 6.78 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่ม Tecno Spark / Camon / POVA ซีรีส์ (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีทั้งจอแบนและจอโค้ง • สัดส่วนขอบจอและตำแหน่งกล้องต่างกันตามรุ่น",
+    "models": [
+      "Tecno T101",
+      "Tecno Spark 8",
+      "Tecno Spark 9",
+      "Tecno Spark 10",
+      "Tecno Spark 20C",
+      "Tecno Spark 30",
+      "Tecno Spark 40 Pro",
+      "Tecno Camon 19",
+      "Tecno Camon 20",
+      "Tecno Camon 30",
+      "Tecno Camon Slim 5G",
+      "Tecno POVA 4",
+      "Tecno POVA 5",
+      "Tecno POVA 6",
+      "Tecno POVA 8 Pro"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น โปรดตรวจสอบขนาดและรูปทรงหน้าจอก่อนติด"
+  },
+  {
+    "id": "zt-blade-a73-specific",
+    "brand": "ZTE",
+    "category": "phone",
+    "year": "2023",
+    "size": "6.6 นิ้ว",
+    "sizeGroup": "6.6-6.7",
+    "filmGroup": "กลุ่มฟิล์มเฉพาะ ZTE Blade A73",
+    "status": "specific",
+    "physical": "จอแบน • ติ่งหยดน้ำ 6.6 นิ้ว",
+    "models": [
+      "ZTE Blade A73"
+    ],
+    "note": "ต้องใช้ฟิล์มเฉพาะรุ่น ZTE Blade A73"
+  },
+  {
+    "id": "zt-all-1998-2026",
+    "brand": "ZTE",
+    "category": "phone",
+    "year": "1998-2026",
+    "size": "5.0 - 6.8 นิ้ว",
+    "sizeGroup": "6.5",
+    "filmGroup": "กลุ่ม ZTE Blade / nubia / Axon ซีรีส์ (รอยืนยันรายรุ่น)",
+    "status": "unverified",
+    "physical": "มีหลายซีรีส์และขนาดหน้าจอ • สัดส่วนขอบจอและติ่งต่างกันตามรุ่น",
+    "models": [
+      "ZTE SF260",
+      "ZTE Blade A52",
+      "ZTE Blade A54",
+      "ZTE Blade A55",
+      "ZTE Blade A72",
+      "ZTE Blade A75",
+      "ZTE Blade V40",
+      "ZTE Blade V50",
+      "ZTE Blade V60",
+      "ZTE nubia Neo",
+      "ZTE nubia Focus",
+      "ZTE nubia Z ซีรีส์"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น โปรดตรวจสอบรุ่นย่อยและขนาดหน้าจอก่อนติด"
+  },
+  {
+    "id": "ipad-102-gen789",
+    "brand": "iPad",
+    "category": "tablet",
+    "year": "2019-2021",
+    "size": "10.2 นิ้ว",
+    "sizeGroup": "tablet",
+    "filmGroup": "กลุ่มฟิล์ม iPad 10.2 นิ้ว (Gen 7 / Gen 8 / Gen 9)",
+    "status": "shared",
+    "physical": "จอแบน 10.2 นิ้ว • มีปุ่มโฮม • กล้องหน้าแนวตั้งตรงกลางด้านบน",
+    "models": [
+      "iPad Gen 7 (10.2\")",
+      "iPad Gen 8 (10.2\")",
+      "iPad Gen 9 (10.2\")"
+    ],
+    "note": "ยืนยันสัดส่วน 10.2 นิ้วและตำแหน่งปุ่มโฮม/กล้องตรงกัน ใช้ร่วมกันได้ทั้ง 3 รุ่น"
+  },
+  {
+    "id": "tab-s6lite-2020-2024",
+    "brand": "Samsung Tab",
+    "category": "tablet",
+    "year": "2020-2024",
+    "size": "10.4 นิ้ว",
+    "sizeGroup": "tablet",
+    "filmGroup": "กลุ่มฟิล์ม Galaxy Tab S6 Lite (10.4 นิ้ว)",
+    "status": "shared",
+    "physical": "จอแบน 10.4 นิ้ว • ไร้ปุ่มโฮม • ขอบจอเท่ากันรอบด้าน",
+    "models": [
+      "Galaxy Tab S6 Lite (2020)",
+      "Galaxy Tab S6 Lite (2022)",
+      "Galaxy Tab S6 Lite (2024)"
+    ],
+    "note": "ยืนยันสัดส่วนหน้าจอ 10.4 นิ้วและขอบจอตรงกัน ใช้ร่วมกันได้"
+  },
+  {
+    "id": "aw-40mm-s456se",
+    "brand": "Apple Watch",
+    "category": "watch",
+    "year": "2018-2024",
+    "size": "40mm",
+    "sizeGroup": "watch",
+    "filmGroup": "กลุ่มฟิล์ม Apple Watch ขนาด 40mm",
+    "status": "shared",
+    "physical": "หน้าปัดสี่เหลี่ยมมุมโค้ง 2.5D ขนาด 40mm",
+    "models": [
+      "Apple Watch Series 4 (40mm)",
+      "Apple Watch Series 5 (40mm)",
+      "Apple Watch Series 6 (40mm)",
+      "Apple Watch SE (40mm)"
+    ],
+    "note": "ยืนยันขนาดตัวเรือน 40mm และรูปทรงหน้าปัดตรงกัน ใช้ร่วมกันได้"
+  },
+  {
+    "id": "gw-40mm-w4567",
+    "brand": "Samsung Watch",
+    "category": "watch",
+    "year": "2021-2024",
+    "size": "40mm",
+    "sizeGroup": "watch",
+    "filmGroup": "กลุ่มฟิล์ม Galaxy Watch ขนาด 40mm",
+    "status": "shared",
+    "physical": "หน้าปัดทรงกลมจอแบน ขนาด 40mm",
+    "models": [
+      "Galaxy Watch 4 (40mm)",
+      "Galaxy Watch 5 (40mm)",
+      "Galaxy Watch 6 (40mm)",
+      "Galaxy Watch 7 (40mm)"
+    ],
+    "note": "ยืนยันขนาดตัวเรือน 40mm หน้าปัดกลมจอแบนตรงกัน"
+  },
+  {
+    "id": "xw-band8-9",
+    "brand": "Xiaomi Watch",
+    "category": "watch",
+    "year": "2023-2024",
+    "size": "Smart Band",
+    "sizeGroup": "watch",
+    "filmGroup": "กลุ่ม Xiaomi Smart Band 8 / 9",
+    "status": "unverified",
+    "physical": "สายรัดข้อมือทรงแคปซูล • ความโค้งขอบกระจกต่างกัน",
+    "models": [
+      "Xiaomi Smart Band 8",
+      "Xiaomi Smart Band 9"
+    ],
+    "note": "ยังไม่ยืนยันความเข้ากันได้ข้ามรุ่น แนะนำใช้ฟิล์มตรงรุ่น"
+  }
+]
